@@ -1,0 +1,16 @@
+factor,setting,trial,ber
+tone_separation,1000 Hz,1,0.0
+tone_separation,1000 Hz,2,0.0
+tone_separation,1000 Hz,3,0.0
+tone_separation,50 Hz,1,0.0
+tone_separation,50 Hz,2,0.0
+tone_separation,50 Hz,3,0.0
+tone_separation,10 Hz,1,0.0
+tone_separation,10 Hz,2,0.0
+tone_separation,10 Hz,3,0.0
+tone_separation,3 Hz,1,0.0
+tone_separation,3 Hz,2,0.0
+tone_separation,3 Hz,3,0.0
+tone_separation,1 Hz,1,0.59375
+tone_separation,1 Hz,2,0.5
+tone_separation,1 Hz,3,0.375
