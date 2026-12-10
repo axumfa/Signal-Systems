@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+sounddevice  # optional: only for --play and record.py

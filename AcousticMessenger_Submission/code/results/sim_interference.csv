@@ -1,0 +1,16 @@
+factor,setting,trial,ber
+interference,none,1,0.0
+interference,none,2,0.0
+interference,none,3,0.0
+interference,tone 3.5 kHz,1,0.0
+interference,tone 3.5 kHz,2,0.0
+interference,tone 3.5 kHz,3,0.0
+interference,tone 1.5 kHz,1,0.0
+interference,tone 1.5 kHz,2,0.0
+interference,tone 1.5 kHz,3,0.0
+interference,tone 1.0 kHz,1,0.625
+interference,tone 1.0 kHz,2,0.5
+interference,tone 1.0 kHz,3,0.375
+interference,babble/speech,1,0.0
+interference,babble/speech,2,0.0
+interference,babble/speech,3,0.0

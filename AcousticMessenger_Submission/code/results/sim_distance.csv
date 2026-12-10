@@ -1,0 +1,16 @@
+factor,setting,trial,ber
+distance,SNR 10 dB,1,0.0
+distance,SNR 10 dB,2,0.0
+distance,SNR 10 dB,3,0.0
+distance,SNR -10 dB,1,0.0
+distance,SNR -10 dB,2,0.0
+distance,SNR -10 dB,3,0.0
+distance,SNR -20 dB,1,0.0
+distance,SNR -20 dB,2,0.0
+distance,SNR -20 dB,3,0.0
+distance,SNR -25 dB,1,0.0625
+distance,SNR -25 dB,2,0.09375
+distance,SNR -25 dB,3,0.03125
+distance,SNR -30 dB,1,0.28125
+distance,SNR -30 dB,2,0.40625
+distance,SNR -30 dB,3,0.40625

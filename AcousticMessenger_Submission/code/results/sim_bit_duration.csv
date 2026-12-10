@@ -1,0 +1,16 @@
+factor,setting,trial,ber
+bit_duration,100 ms,1,0.0
+bit_duration,100 ms,2,0.0
+bit_duration,100 ms,3,0.0
+bit_duration,20 ms,1,0.0
+bit_duration,20 ms,2,0.0
+bit_duration,20 ms,3,0.0
+bit_duration,5 ms,1,0.0
+bit_duration,5 ms,2,0.0
+bit_duration,5 ms,3,0.0
+bit_duration,2 ms,1,0.375
+bit_duration,2 ms,2,0.5625
+bit_duration,2 ms,3,0.375
+bit_duration,1 ms,1,0.4375
+bit_duration,1 ms,2,0.53125
+bit_duration,1 ms,3,0.59375
